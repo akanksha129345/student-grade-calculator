@@ -1,0 +1,63 @@
+STUDENT GRADE CALCULATOR - TEST CASES
+
+Run: python grade_calculator.py
+
+1. Valid A grade
+   Input: Name = Riya, Marks = 95
+   Expected: Grade A and an excellent message.
+
+2. Lower boundary of A
+   Input: Name = Aman, Marks = 90
+   Expected: Grade A.
+
+3. Valid B grade
+   Input: Name = Priya, Marks = 85
+   Expected: Grade B and "Very Good!" message.
+
+4. Lower boundary of B
+   Input: Name = Dev, Marks = 80
+   Expected: Grade B.
+
+5. Valid C grade
+   Input: Name = Neha, Marks = 75
+   Expected: Grade C.
+
+6. Valid D grade
+   Input: Name = Om, Marks = 65
+   Expected: Grade D.
+
+7. Lowest passing boundary
+   Input: Name = Sam, Marks = 60
+   Expected: Grade D.
+
+8. Fail grade
+   Input: Name = Jay, Marks = 45
+   Expected: Grade F and an encouraging message.
+
+9. Lowest valid mark
+   Input: Name = Ana, Marks = 0
+   Expected: Grade F.
+
+10. Highest valid mark
+    Input: Name = Ira, Marks = 100
+    Expected: Grade A.
+
+11. Marks below range
+    Input: Marks = -5, then 75
+    Expected: Reject -5, ask again, then show Grade C.
+
+12. Marks above range
+    Input: Marks = 120, then 85
+    Expected: Reject 120, ask again, then show Grade B.
+
+13. Non-numeric marks
+    Input: Marks = abc, then 85
+    Expected: Show numeric-input error, ask again, then show Grade B.
+
+14. Decimal marks
+    Input: Marks = 72.5
+    Expected: Grade C.
+
+15. Empty student name
+    Input: Name = blank, then Priya
+    Expected: Ask for the name again.
